@@ -4087,6 +4087,477 @@
       "lesson": "Unit 2 Station 1",
       "count_de_en": 0,
       "count_en_de": 0
+    },
+    {
+      "en": "chippie",
+      "de": [
+        "Fish-and-Chips-Bude"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "detail",
+      "de": [
+        "Detail",
+        "Einzelheit"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "guide",
+      "de": [
+        "Führer",
+        "Führerin"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "tourist",
+      "de": [
+        "Tourist",
+        "Touristin"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "visitor",
+      "de": [
+        "Besucher",
+        "Besucherin"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "information desk",
+      "de": [
+        "Infotheke"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "tourist information centre",
+      "de": [
+        "Touristeninformation"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "to book",
+      "de": [
+        "buchen"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "to explore",
+      "de": [
+        "erforschen"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "sightseeing",
+      "de": [
+        "Sightseeing"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "visit",
+      "de": [
+        "Besuch"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "to visit",
+      "de": [
+        "besuchen"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "guided tour",
+      "de": [
+        "Führung"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "castle",
+      "de": [
+        "Schloss"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "market",
+      "de": [
+        "Markt"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "museum",
+      "de": [
+        "Museum"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "park",
+      "de": [
+        "Park"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "skyscraper",
+      "de": [
+        "Wolkenkratzer"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "bus",
+      "de": [
+        "Bus"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "car",
+      "de": [
+        "Auto"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "plane",
+      "de": [
+        "Flugzeug"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "ship",
+      "de": [
+        "Schiff"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "station",
+      "de": [
+        "Bahnhof"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "taxi",
+      "de": [
+        "Taxi"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "train",
+      "de": [
+        "Zug"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "underground",
+      "de": [
+        "U-Bahn"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "harbour",
+      "de": [
+        "Hafen"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "ferry",
+      "de": [
+        "Fähre"
+      ],
+      "lesson": "Unit 2 Station 1",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "high",
+      "de": [
+        "hoch",
+        "groß"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "beautiful",
+      "de": [
+        "schön",
+        "hübsch",
+        "wunderbar"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "relaxing",
+      "de": [
+        "entspannend"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "Chinese",
+      "de": [
+        "chinesisch",
+        "Chinese",
+        "Chinesin"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "cute",
+      "de": [
+        "niedlich",
+        "süß"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "usual",
+      "de": [
+        "üblich"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "fantastic",
+      "de": [
+        "fantastisch",
+        "großartig"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "less",
+      "de": [
+        "weniger"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "short",
+      "de": [
+        "kurz"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "mouse",
+      "de": [
+        "Maus"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "centimetre",
+      "de": [
+        "Zentimeter"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "tall",
+      "de": [
+        "groß",
+        "hoch"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "world",
+      "de": [
+        "Erde",
+        "Welt"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "detective",
+      "de": [
+        "Detektiv",
+        "Detektivin"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "to react",
+      "de": [
+        "reagieren"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "everybody",
+      "de": [
+        "jeder",
+        "alle"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "show-off",
+      "de": [
+        "Angeber",
+        "Angeberin"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "unusual",
+      "de": [
+        "ungewöhnlich"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "stupid",
+      "de": [
+        "dumm",
+        "blöd"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "viewer",
+      "de": [
+        "Zuschauer",
+        "Zuschauerin"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "location",
+      "de": [
+        "Handlungsort",
+        "Lage",
+        "Standort"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
+    },
+    {
+      "en": "scenery",
+      "de": [
+        "Landschaft",
+        "Kulisse"
+      ],
+      "lesson": "Unit 2 Station 2",
+      "count_de_en": 0,
+      "count_en_de": 0
     }
   ]
 }
