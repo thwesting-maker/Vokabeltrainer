@@ -587,16 +587,47 @@ function vocabById(id) {
 }
 
 /** Waehlt bis zu `count` zufaellige, eindeutige Ablenker-Vokabeln aus dem restlichen Wortschatz. */
-function buildDistractors(vocab, count) {
-  const pool = vocabCache.filter((v) => v.id !== vocab.id);
-  for (let i = pool.length - 1; i > 0; i--) {
+function shuffleArray(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [pool[i], pool[j]] = [pool[j], pool[i]];
+    [arr[i], arr[j]] = [arr[j], arr[i]];
   }
+  return arr;
+}
+
+/**
+ * Grobe Wortart-Erkennung anhand der deutschen Übersetzung(en): großgeschrieben = Nomen,
+ * endet auf -en/-ern/-eln = Verb, sonst "other" (Adjektiv/Adverb/Phrase).
+ */
+function classifyGermanType(vocab) {
+  const entries = vocab.de || [];
+  for (const raw of entries) {
+    const stripped = (raw || "").trim().replace(/^(der|die|das)\s+/i, "");
+    const firstWord = stripped.split(/\s+/)[0] || "";
+    if (/^[A-ZÄÖÜ]/.test(firstWord)) return "noun";
+  }
+  for (const raw of entries) {
+    const stripped = (raw || "").trim().replace(/^sich\s+/i, "").replace(/^(der|die|das)\s+/i, "");
+    const firstWord = stripped.split(/\s+/)[0] || "";
+    if (/^[a-zäöü]/.test(firstWord) && /(en|ern|eln)$/.test(firstWord)) return "verb";
+  }
+  return "other";
+}
+
+/** Waehlt bis zu `count` Ablenker-Vokabeln, bevorzugt aus derselben Wortart wie die richtige Antwort. */
+function buildDistractors(vocab, count) {
+  const type = classifyGermanType(vocab);
+  const pool = vocabCache.filter((v) => v.id !== vocab.id);
+  const sameType = [];
+  const otherType = [];
+  pool.forEach((v) => (classifyGermanType(v) === type ? sameType : otherType).push(v));
+  shuffleArray(sameType);
+  shuffleArray(otherType);
+
   const correctLabel = vocab.de.join(" / ");
   const used = new Set([normalize(correctLabel)]);
   const picked = [];
-  for (const v of pool) {
+  for (const v of sameType.concat(otherType)) {
     const label = v.de.join(" / ");
     const n = normalize(label);
     if (used.has(n)) continue;

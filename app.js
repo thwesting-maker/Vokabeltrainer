@@ -710,15 +710,52 @@ function vocabById(id) {
 }
 
 /** Wählt bis zu `count` zufällige, eindeutige englische Wörter aus dem restlichen Wortschatz als Ablenker. */
-function buildDistractors(vocab, count) {
-  const pool = vocabCache.filter((v) => v.id !== vocab.id);
-  for (let i = pool.length - 1; i > 0; i--) {
+function shuffleArray(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [pool[i], pool[j]] = [pool[j], pool[i]];
+    [arr[i], arr[j]] = [arr[j], arr[i]];
   }
+  return arr;
+}
+
+/**
+ * Grobe Wortart-Erkennung anhand der deutschen Übersetzung(en): großgeschrieben = Nomen,
+ * endet auf -en/-ern/-eln = Verb, sonst "other" (Adjektiv/Adverb/Phrase).
+ */
+function classifyGermanType(vocab) {
+  const entries = vocab.de || [];
+  for (const raw of entries) {
+    const stripped = (raw || "").trim().replace(/^(der|die|das)\s+/i, "");
+    const firstWord = stripped.split(/\s+/)[0] || "";
+    if (/^[A-ZÄÖÜ]/.test(firstWord)) return "noun";
+  }
+  for (const raw of entries) {
+    const stripped = (raw || "").trim().replace(/^sich\s+/i, "").replace(/^(der|die|das)\s+/i, "");
+    const firstWord = stripped.split(/\s+/)[0] || "";
+    if (/^[a-zäöü]/.test(firstWord) && /(en|ern|eln)$/.test(firstWord)) return "verb";
+  }
+  return "other";
+}
+
+/** Wortart anhand des Englischen ("to " = Verb), sonst anhand der deutschen Übersetzung. */
+function classifyWordType(vocab) {
+  if ((vocab.en || "").trim().toLowerCase().startsWith("to ")) return "verb";
+  return classifyGermanType(vocab);
+}
+
+/** Waehlt bis zu `count` Ablenker, bevorzugt aus derselben Wortart wie die richtige Antwort. */
+function buildDistractors(vocab, count) {
+  const type = classifyWordType(vocab);
+  const pool = vocabCache.filter((v) => v.id !== vocab.id);
+  const sameType = [];
+  const otherType = [];
+  pool.forEach((v) => (classifyWordType(v) === type ? sameType : otherType).push(v));
+  shuffleArray(sameType);
+  shuffleArray(otherType);
+
   const used = new Set([normalize(vocab.en)]);
   const picked = [];
-  for (const v of pool) {
+  for (const v of sameType.concat(otherType)) {
     const n = normalize(v.en);
     if (used.has(n)) continue;
     used.add(n);
